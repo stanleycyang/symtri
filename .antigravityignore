@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs & caches
+.next/
+.turbo/
+.vercel/
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Lockfiles
+bun.lock
+bun.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Static media & binary assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.avif
+*.ico
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.pdf
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.zip
+
+# Test artifacts, logs & OS files
+playwright-report/
+test-results/
+*.log
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
